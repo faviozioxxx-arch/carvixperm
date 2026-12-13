@@ -1,0 +1,16 @@
+name: ${pluginName}
+version: ${pluginVersion}
+main: dev.aria.permissions.AriaPermissions
+api-version: '1.21'
+author: ARIA
+description: LuckPerms-style permissions management for Paper.
+commands:
+  lp:
+    description: ARIA Permissions command
+    usage: /lp
+    aliases: [ariapermissions, ariap]
+    permission: aria.permissions.admin
+permissions:
+  aria.permissions.admin:
+    description: Allows administration of ARIA Permissions
+    default: op
